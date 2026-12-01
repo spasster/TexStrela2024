@@ -1,3 +1,7 @@
 gallery/yolov8x.pt
 gallery/media/*
 gallery/migrations/*
+.DS_Store
+__pycache__/
+*.pyc
+.idea/
