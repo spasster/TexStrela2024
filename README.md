@@ -34,7 +34,7 @@ Target system: Windows 10. The original instructions say Python 3.11.7 is requir
    ```
    pip install -r requirments.txt
    ```
-3. Start a MySQL server and create a database named `tex-strela`. The default connection in `gallery/gallery/settings.py` is user `root` without a password; change it there if yours differs.
+3. Start a MySQL server and create a database named `tex-strela`. The default connection in `gallery/gallery/settings.py` is user `root` without a password; change it there if yours differs. Set `DJANGO_SECRET_KEY` for anything beyond local use.
 4. Apply migrations:
    ```
    cd gallery
